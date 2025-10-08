@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SignSense</string>
+    <string name="title_activity_main">SignSense</string>
+    <string name="package_name">com.signsense.app</string>
+    <string name="custom_url_scheme">com.signsense.app</string>
+</resources>

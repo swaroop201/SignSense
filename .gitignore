@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.env.*
+
+# Node / Web
+node_modules/
+dist/
+build/
+.next/
+.out/
+coverage/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Data / Models / Checkpoints
+*.ckpt
+*.h5
+*.onnx
+*.tflite
+*.pth
+*.pt
+
+# Media (track with LFS if needed)
+*.mp4
+*.mov
+*.avi
+*.zip
+*.tar
+*.tar.gz
